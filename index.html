@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Морской бой</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+    }
+    .cell > div {
+    display: none;
+}
+ .no{
+    background-color: red;
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 1rem;
+    margin: auto;
+    margin-top: 0.5rem;
+ }
+
+    /* Цвета для текста */
+    .text2 { color: blueviolet; }
+    .text3 { color: green; }
+    .text4 { color: blue; }
+    .text5 { color: yellow; }
+
+    h1.title { text-align: center; margin-bottom: 20px; }
+
+    .board {
+        position: relative;
+        margin-left: 530px; 
+        margin-top: -140px;
+    }
+
+    /* Буквы слева */
+    .letters {
+        position: absolute;
+        left: -40px;
+        top: 0;
+    }
+    .letters div {
+        height: 40px;
+        line-height: 40px;
+    }
+
+    /* Цифры сверху */
+    .numbers {
+        position: absolute;
+        top: -40px;
+        left: 0;
+    }
+    .numbers span {
+        display: inline-block;
+        width: 40px;
+        text-align: center;
+    }
+
+    .row { display: flex; }
+    .cell {
+        width: 40px;
+        height: 40px;
+        border: 1px solid black;
+        background-color:white;
+        text-align: center;
+        vertical-align: top;
+        box-sizing: border-box;
+
+    }
+    .cell:hover {
+        background-color: rgb(249, 55, 55);
+        cursor: pointer;
+    }
+   
+     .ship2{
+        background-color: blueviolet;
+        width: 4rem;
+        height: 5rem;
+    }
+    .ship3{
+        background-color:blue;
+        width: 4rem;
+        height: 3rem;
+    }
+      .ship4{
+        background-color:blue;
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+        .ship5{
+        background-color:blueviolet;
+        width: 2.5rem;
+        height: 3rem;
+    }
+         .ship7{
+        background-color:green;
+        width: 2.5.1rem;
+        height: 2.4rem;
+    }
+       .ship9{
+        background-color:green;
+        width: 2.5.1rem;
+        height: 2.4rem;
+    }
+       .ship10{
+        background-color:yellow;
+        width: 2.5rem;
+        height: 2.4rem;
+    }
+       .ship11{
+        background-color:green;
+        width: 2.5.1rem;
+        height: 2.4rem;
+    }
+       .ship12{
+        background-color:green;
+        width: 2.5.1rem;
+        height: 2.4rem;
+    }
+    
+</style>
+</head>
+<body>
+<h1 class="title">Морской бой!</h1>
+
+<h2 class="text2">Корабль с 4 клетками — 1</h2>
+<h2 class="text3">Корабль с 3 клетками — 2</h2>
+<h2 class="text4">Корабль с 2 клетками — 3</h2>
+<h2 class="text5">Корабль с 1 клеткой — 4</h2>
+
+<div class="board">
+    <!-- Буквы слева -->
+    <div class="letters">
+        <div>A</div>
+        <div>B</div>
+        <div>C</div>
+        <div>D</div>
+        <div>E</div>
+        <div>F</div>
+        <div>G</div>
+        <div>H</div>
+        <div>I</div>
+        <div>J</div>
+    </div>
+
+    <!-- Цифры сверху -->
+    <div class="numbers">
+        <span>1</span>
+        <span>2</span>
+        <span>3</span>
+        <span>4</span>
+        <span>5</span>
+        <span>6</span>
+        <span>7</span>
+        <span>8</span>
+        <span>9</span>
+    
+    </div>
+
+    <!-- Сетка 10x10 -->
+    <div class="grid">
+        <!-- 10 строк -->
+  <div class="row">
+    <div class="cell"><div class="no"></div></div>
+    <div class="cell"><div class="no"></div></div>
+    <div class="cell"><div class="no"></div></div>
+    <div class="cell"><div class="no"></div></div>
+    <div class="cell"><div class="no"></div></div>
+    <div class="cell"><div class="no"></div></div>
+    <div class="cell"><div class="no"></div></div>
+    <div class="cell"><div class="no"></div></div>
+    <div class="cell"><div class="ship3"></div></div>
+    <div class="cell"><div class="ship4"></div></div>
+  </div>
+  <!-- Остальные строки можно оставить как есть -->
+</div>
+
+        <div class="row">
+            <div class="cell">
+
+            </div><div class="cell">
+                    <div class="ship2"></div>
+
+            </div><div class="cell">
+            </div><div class="cell"></div><div class="cell"></div>
+
+            <div class="cell">
+                    <div class="ship10"></div>
+            </div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+
+        </div>
+        <div class="row">
+            <div class="cell"></div><div class="cell">
+                       <div class="ship2"></div>
+                       
+            </div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+            <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+        </div>
+        <div class="row">
+            <div class="cell"></div><div class="cell">
+                       <div class="ship2"></div>
+            </div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+            <div class="cell">
+                <div class="ship11"></div>
+            </div><div class="cell">
+                    <div class="ship12"></div>
+            </div>
+
+            <div class="cell">
+                    <div class="ship12"></div>
+                    
+            </div><div class="cell"></div><div class="cell"></div>
+        </div>
+        <div class="row">
+            <div class="cell"></div><div class="cell">
+                       <div class="ship2"></div>
+            </div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+            <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+        </div>
+
+        <div class="row">
+            <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+            <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+        </div>
+
+        <div class="row">
+            <div class="cell">
+                
+            </div><div class="cell">
+                    <div class="ship10"></div>
+            </div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+            <div class="cell"></div><div class="cell">
+                <div class="ship10"></div>
+
+            </div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+
+        </div>
+        <div class="row">
+            <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+            <div class="cell">
+                    <div class="ship4"></div>
+            </div><div class="cell">
+                    <div class="ship4"></div>
+            </div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+
+        </div>
+
+        <div class="row">
+            <div class="cell">
+                <div class="ship10"></div>
+            </div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+            <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+        </div>
+
+        <div class="row">
+            <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+
+            <div class="cell">
+                <div class="ship7"></div>
+
+            </div><div class="cell">
+                 <div class="ship9"></div>
+
+            </div><div class="cell">
+                 <div class="ship9"></div>
+            </div><div class="cell"></div><div class="cell"></div>
+        </div>
+    </div>
+</div>
+<script>
+
+document.querySelectorAll(".cell").forEach(cell => {
+    cell.addEventListener("click", () => {
+        const inner = cell.querySelector("div");
+
+        if (inner) {
+            inner.style.display = "block";
+        } else {
+            const miss = document.createElement("div");
+            miss.classList.add("no");
+            cell.appendChild(miss);
+            miss.style.display = "block";
+        }
+
+        // Проверяем, какой корабль был найден, и уменьшаем счётчик
+        if (inner && inner.classList.contains("ship11")) updateCounter(".text3");
+        if (inner && inner.classList.contains("ship2")) updateCounter(".text2");
+        if (inner && inner.classList.contains("ship7")) updateCounter(".text3");
+        if (inner && inner.classList.contains("ship4")) updateCounter(".text4");
+        if (inner && (inner.classList.contains("ship10") ||
+                      inner.classList.contains("ship9") ||
+                      inner.classList.contains("ship7"))) {
+            updateCounter(".text5");
+        }
+
+        cell.style.pointerEvents = "none";
+    });
+});
+
+
+// Функция уменьшает число на 1 в нужном заголовке
+function updateCounter(selector) {
+    const elem = document.querySelector(selector);
+    if (!elem) return;
+
+    const text = elem.textContent;
+    const match = text.match(/(\d+)$/); // находим число в конце строки
+    if (match) {
+        let number = parseInt(match[1]);
+        if (number > 0) number -=1;
+        elem.textContent = text.replace(/\d+$/, number);
+    }
+}
+</script>
